@@ -1,0 +1,8 @@
+Agricultural Commodity Price Intelligence Project
+Cleaned records: 5557
+States: 23
+Markets: 531
+Commodities: 186
+Mean modal price: 4417.50
+Median modal price: 3000.00
+Limitation: no date column; no genuine time-series forecast possible.
